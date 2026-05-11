@@ -14,7 +14,5 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-# generated images (produced when notebooks are run)
-images/*.png
-images/*.jpg
-!images/.gitkeep
+# images folder tracked
+images/.gitkeep
