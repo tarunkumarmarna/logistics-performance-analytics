@@ -1,0 +1,20 @@
+# large data files — download from Kaggle
+# https://www.kaggle.com/datasets/amitanshjoshi/delhivery-logistics-dataset
+data/delhivery_raw.csv
+data/delhivery_cleaned.csv
+data/logistics.db
+
+# notebook outputs
+notebooks/.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# system
+.DS_Store
+Thumbs.db
+
+# generated images (produced when notebooks are run)
+images/*.png
+images/*.jpg
+!images/.gitkeep
